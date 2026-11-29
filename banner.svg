@@ -1,6 +1,6 @@
-<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="248" viewBox="0 0 900 248" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="248" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#1e1e2e"/>
       <stop offset="100%" stop-color="#11111b"/>
     </linearGradient>
@@ -27,7 +27,7 @@
   </style>
 
   <!-- Outer Frame -->
-  <rect x="1" y="1" width="898" height="238" rx="14" fill="url(#bgGrad)" stroke="#45475a" stroke-width="2"/>
+  <rect x="1" y="1" width="898" height="246" rx="14" fill="url(#bgGrad)" stroke="#45475a" stroke-width="2"/>
   <rect x="1" y="1" width="898" height="3" rx="2" fill="url(#accentGrad)"/>
 
   <!-- Window Titlebar -->
@@ -38,29 +38,32 @@
   <circle cx="66" cy="21" r="6" fill="#a6e3a1"/>
   <text x="450" y="25" text-anchor="middle" fill="#a6adc8" font-size="12" class="mono">assav@cachyos:~ — Konsole (Catppuccin Mocha)</text>
 
-  <!-- Terminal Content -->
-  <text x="28" y="68" fill="#89b4fa" font-size="14" font-weight="bold" class="mono">assav@cachyos</text>
-  <text x="142" y="68" fill="#6c7086" font-size="14" class="mono">:~$</text>
-  <text x="172" y="68" fill="#cdd6f4" font-size="14" class="mono">whoami --profile</text>
+  <!-- Prompt 1 -->
+  <text x="28" y="66" font-size="14" class="mono">
+    <tspan fill="#89b4fa" font-weight="bold">assav@cachyos</tspan><tspan fill="#6c7086">:~$ </tspan><tspan fill="#cdd6f4">whoami --profile</tspan>
+  </text>
 
   <g class="l1">
     <text x="28" y="96" fill="#cdd6f4" font-size="22" font-weight="bold" class="title">Alex Sandro da Silva Avila</text>
-    <text x="336" y="96" fill="#b4befe" font-size="13" class="mono">• Full-Stack • Linux (CachyOS) • Local AI • Salesforce</text>
+    <text x="28" y="117" fill="#b4befe" font-size="13" class="mono">Full-Stack  •  Linux (CachyOS / KDE)  •  Local AI  •  Salesforce</text>
   </g>
 
+  <!-- Prompt 2 -->
   <g class="l2">
-    <text x="28" y="132" fill="#89b4fa" font-size="14" font-weight="bold" class="mono">assav@cachyos</text>
-    <text x="142" y="132" fill="#6c7086" font-size="14" class="mono">:~$</text>
-    <text x="172" y="132" fill="#cdd6f4" font-size="14" class="mono">cat /etc/stack.conf</text>
-    <text x="28" y="156" fill="#94e2d5" font-size="13" class="mono">Python (Faster-Whisper) • Go (Fyne/Wails/TUI) • React • Java/Spring • AWS • Apex/LWC</text>
+    <text x="28" y="149" font-size="14" class="mono">
+      <tspan fill="#89b4fa" font-weight="bold">assav@cachyos</tspan><tspan fill="#6c7086">:~$ </tspan><tspan fill="#cdd6f4">cat /etc/stack.conf</tspan>
+    </text>
+    <text x="28" y="172" fill="#94e2d5" font-size="13" class="mono">Python (Faster-Whisper) • Go (Fyne / Wails / TUI) • React • Java/Spring • AWS • Apex/LWC</text>
   </g>
 
+  <!-- Prompt 3 -->
   <g class="l3">
-    <text x="28" y="190" fill="#89b4fa" font-size="14" font-weight="bold" class="mono">assav@cachyos</text>
-    <text x="142" y="190" fill="#6c7086" font-size="14" class="mono">:~$</text>
-    <text x="172" y="190" fill="#cdd6f4" font-size="14" class="mono">./status --open-to-work</text>
-    <circle cx="35" cy="212" r="5" fill="#a6e3a1" class="dot"/>
-    <text x="48" y="216" fill="#a6e3a1" font-size="13" font-weight="bold" class="mono">[ONLINE] Aberto a oportunidades: Dev Júnior (Full-Stack / Backend) &amp; Salesforce</text>
-    <rect x="692" y="203" width="9" height="16" fill="#b4befe" class="cursor"/>
+    <text x="28" y="204" font-size="14" class="mono">
+      <tspan fill="#89b4fa" font-weight="bold">assav@cachyos</tspan><tspan fill="#6c7086">:~$ </tspan><tspan fill="#cdd6f4">./status --open-to-work</tspan>
+    </text>
+    <circle cx="35" cy="224" r="5" fill="#a6e3a1" class="dot"/>
+    <text x="48" y="228" font-size="13" font-weight="bold" class="mono">
+      <tspan fill="#a6e3a1">[ONLINE] Aberto a oportunidades: Dev Júnior (Full-Stack / Backend) &amp; Salesforce</tspan><tspan fill="#b4befe" dx="6" class="cursor">▋</tspan>
+    </text>
   </g>
 </svg>
